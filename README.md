@@ -28,5 +28,8 @@ It includes a final review summary and built-in autosave using `localStorage` to
 └── README.md    # Project documentation
 
 ## 🛠️ How to Run Locally
+
+```text
 Since this project uses plain HTML, CSS, and JS, you don't need to install any packages or set up a build pipeline.
+
 Simply double-click on index.html to open it in your default web browser, or use an extension like VS Code Live Server.
